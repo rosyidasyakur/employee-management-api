@@ -7,7 +7,7 @@ const pool = new Pool({
   port: 5432,
   database: 'sisfodik',
   user: 'postgres',
-  password: 'rosyidgans'
+  password: 'my_pw_coy'
 });
 
 app.get('/', (req, res) => {
